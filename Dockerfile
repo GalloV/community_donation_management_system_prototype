@@ -49,8 +49,8 @@ COPY --from=builder --chown=nextjs:nodejs /app/.next/static ./.next/static
 
 USER nextjs
 
-EXPOSE 3000
-ENV PORT 3000
+EXPOSE 3005
+ENV PORT 3005
 ENV HOSTNAME "0.0.0.0"
 
 # Note: The API URL must be provided at BUILD time for Next.js to inline it if it's NEXT_PUBLIC_
